@@ -1,0 +1,183 @@
+/* font import */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+
+
+
+
+/* genel stiller */
+ 
+body{
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: radial-gradient(circle at center, #591C2B 0%, #331019 65%, #19070C 100%);
+    color: #19070C ;
+    font-family:"poppins";
+    
+}
+
+a{
+   text-decoration: none;
+}
+
+/* header */
+header {
+
+display: flex ;
+align-items: center ;
+justify-content: space-between;
+padding: 14px 40px;
+background-color: rgba(25, 7, 12, 0.55);;
+
+}
+ 
+.logo {
+    font-size:22px ;
+    font-weight: 700px; ;
+    color:#ffffff ;
+}
+nav a{
+    margin: 0 14px;
+    font-size: 14px;
+    color: #c7d2fe;
+    
+}
+
+nav a:hover{
+    color: #ffffff ;
+
+}
+
+header button {
+    padding: 8px 20px;
+    border: 2px solid #ffffff ;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600; 
+    color: #ffffff ;
+    background: none;
+    cursor: pointer
+
+}
+
+/* ana icerikler */
+
+main{
+    flex: 1;
+    display:flex ;
+    flex-direction: column ;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 15px;
+    text-align: center;
+
+}
+
+h1{
+    margin: 0;
+    color: #ffffff;
+    font-size: 36px;
+}
+.subtitle{ 
+    margin-bottom: 40px;
+    color: #c7d2fe;
+
+}
+/* kartlari yan yana diz */
+.packages {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap; 
+
+}
+.card{
+    width:250px;
+    background:#ffffff;
+    padding: 30px 25px;
+    box-sizing: border-box;
+    border-radius: 16px;
+    box-shadow: 0 10pc 25px rgba(0, 0, 0, 0.3);
+    
+}
+.card:hover{
+    transform:translate(-8px) ;    
+}
+
+.card h2 {
+    margin: 0;
+    font-size: 22px;
+    color: #231116 ;
+}
+
+.price span {
+    font-size: 14px;
+    font-weight: 400;
+    color: #231116
+    ;
+}
+.card ul{
+    margin-bottom: 25px;
+    padding: 0;
+    list-style: none;
+    text-align: left;
+
+}
+.card li{
+    padding: 9px 0;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 14px ;
+}
+.card a{
+    background:#7A2439;
+    color: #ffffff;
+    padding: 12px;
+    font-weight: 600;
+    display: block;
+    border-radius: 30px;
+
+}
+.popular{
+    padding: 40px 25px;
+    background: linear-gradient(160deg, #9E2A45 0%, #68182C 100%);
+    color:#ffffff ;
+    transform: scale(1.06);
+    position: relative;
+
+}
+.popular:hover{
+    transform: scale(1.06) translateY(-8px);
+}
+.pupular h2, .popular.price span{
+    color:#e0e7ff
+}
+.popular li{
+    border-bottom-color:rgba(255, 255, 255, 0.25)
+
+}
+.popular a{
+    background: #ffffff;
+    color: #7A2439;
+
+
+}
+.badge{
+    position: absolute;
+    top: -14px;
+    left: 75;
+    transform: translateX(0%);
+    background: #f59e0b;
+    color:#ffffff;
+    font-size: 12px;
+    font-weight: 600px; 
+    padding: 4px 14px;
+    border-radius: 20px;
+
+
+    
+}
